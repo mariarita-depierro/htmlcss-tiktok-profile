@@ -2,4 +2,73 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: "TikTok Sans", sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px;
+
+    h1 {
+        font-size: 20px;
+    }
+}
+
+main {
+    .profile {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        width: 100px;
+    }
+
+    .logo {
+        width: 70px;
+        height: 70px;
+        border-radius: 100%;
+        border: 5px solid #00008b;
+    }
+
+    .followers-likes {
+        font-weight: bold;
+    }
+
+    .transparent {
+        color: rgba(0, 0, 0, 0.5);
+    }
+
+    .followers-likes,
+    .transparent,
+    .social-btn {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .social-btn {
+        span:first-child {
+            padding: 10px 0 10px 50px;
+            width: 150px;
+            color: #fff;
+            border: none;
+            background-color: #ff3364;
+        }
+
+        span {
+            padding: 10px;
+            border: 2px solid rgba(0, 0, 0, 0.3);
+        }
+    }
+
+    .grid-img {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+
+        img {
+            width: 100px;
+            height: 100px;
+        }
+    }
 }
