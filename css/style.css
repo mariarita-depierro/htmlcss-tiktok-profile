@@ -91,6 +91,21 @@ main {
         display: flex;
         justify-content: space-around;
         margin: 0 20px 10px 20px;
+
+        i:first-child {
+            position: relative;
+        }
+
+        i:first-child::after {
+            content: "\2014";
+            position: absolute;
+            display: flex;
+            bottom: -21px;
+            left: -3px;
+            font-size: 20px;
+            color: rgba(0, 0, 0, 0.6);
+        }
+
     }
 
     p {
@@ -110,6 +125,7 @@ main {
     }
 
     .grid-img {
+        position: relative;
         display: grid;
         grid-template-columns: repeat(3, 1fr);
         justify-items: center;
@@ -119,5 +135,6 @@ main {
             min-height: 230px;
             object-fit: cover
         }
+
     }
 }
